@@ -8,7 +8,7 @@ FCord adds a configurable plugin catalog, themes, profile customization and opti
 
 ## Current release
 
-FCord **1.7.5** (December 2, 2026) fixes three crashes in voice and streaming, stops the window from growing while you drag it on a scaled display, adds new local features ported (private message tags, FCord Wrapped, FCordPet, Mini Games), makes plugin windows readable in every Discord appearance and brings back five plugins whose style sheet never loaded. Windows x64 is the Stable release; Linux x64, macOS and the Chromium extension are Beta. Firefox keeps its signed 1.7.1 Beta extension for this version.
+FCord **1.7.5** (December 2, 2026) fixes three crashes in voice and streaming, stops the window from growing while you drag it on a scaled display, adds new local features ported (private message tags, FCord Wrapped, FCordPet, Mini Games), makes plugin windows readable in every Discord appearance and brings back five plugins whose style sheet never loaded. Windows x64 is the Stable release; Linux x64, macOS and the Chromium extension are Beta. The Firefox extension (Beta) is signed by Mozilla.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
@@ -19,14 +19,14 @@ FCord **1.7.5** (December 2, 2026) fixes three crashes in voice and streaming, s
 | [FCord-Setup-1.7.0-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.0/FCord-Setup-1.7.0-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized, 1.7.0 build) |
 | [FCord-Setup-1.7.5-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.5/FCord-Setup-1.7.5-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) |
 | [FCord-1.7.5-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.5/FCord-1.7.5-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
-| [FCord-1.7.1-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.1/FCord-1.7.1-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer, 1.7.1 build): open the file in Firefox to install it |
+| [FCord-1.7.5-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.5/FCord-1.7.5-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
 | [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.5/checksums.txt) | — | SHA-256 hashes of all release files |
 | [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.5/release-manifest.json) | — | Ed25519-signed update metadata |
 | [download-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.5/download-manifest.json) | — | Machine-readable download selection and channels |
 
 SHA-256 of `FCord-Setup-1.7.5.exe`: `4226de8aa3b115cae8e7e9ff9162fda0695d08d11a7437ba029c9b40a5c18f5c`
 
-Windows 10 / 11 (x64) is physically validated (Stable). Chromium MV3 is validated automatically (load, runtime on Discord, settings kept) and published as Beta. Linux x64 and macOS (Apple Silicon and Intel, not notarized) are validated automatically in CI against the official Discord client and published as Beta. For 1.7.5 the Apple Silicon disk image stays on its 1.7.0 build (its checksums and manifests are on the 1.7.0 release). The Firefox extension is signed by Mozilla and checked in Firefox (permanent install, load on Discord, settings kept), also published as Beta; for 1.7.5 the signed 1.7.1 extension remains the current one (its checksums are on the 1.7.1 release).
+Windows 10 / 11 (x64) is physically validated (Stable). Chromium MV3 is validated automatically (load, runtime on Discord, settings kept) and published as Beta. Linux x64 and macOS (Apple Silicon and Intel, not notarized) are validated automatically in CI against the official Discord client and published as Beta. For 1.7.5 the Apple Silicon disk image stays on its 1.7.0 build (its checksums and manifests are on the 1.7.0 release). The Firefox extension is signed by Mozilla and checked in Firefox (permanent install, load on Discord, settings kept), also published as Beta.
 
 ## Install or repair
 
