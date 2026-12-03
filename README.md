@@ -8,7 +8,7 @@ FCord adds a configurable plugin catalog, themes, profile customization and opti
 
 ## Current release
 
-FCord **1.7.5** (December 2, 2026) fixes three crashes in voice and streaming, stops the window from growing while you drag it on a scaled display, adds new local features ported from Kittycord (private message tags, FCord Wrapped, FCordPet, Mini Games), makes plugin windows readable in every Discord appearance and brings back five plugins whose style sheet never loaded. Windows x64 is the Stable release; Linux x64, macOS and the Chromium extension are Beta. Firefox keeps its signed 1.7.1 Beta extension for this version.
+FCord **1.7.5** (December 2, 2026) fixes three crashes in voice and streaming, stops the window from growing while you drag it on a scaled display, adds new local features ported (private message tags, FCord Wrapped, FCordPet, Mini Games), makes plugin windows readable in every Discord appearance and brings back five plugins whose style sheet never loaded. Windows x64 is the Stable release; Linux x64, macOS and the Chromium extension are Beta. Firefox keeps its signed 1.7.1 Beta extension for this version.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
