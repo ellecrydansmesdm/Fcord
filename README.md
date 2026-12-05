@@ -8,7 +8,7 @@ FCord adds a configurable plugin catalog, themes, profile customization and opti
 
 ## Current release
 
-FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog, lets every FClient account talk with the shared microphone again, stops messages and pasted screenshots from getting stuck, makes Silent Delete work between FCord users again, and repairs the plugins broken by Discord's 5 December build (FrequentQuickSwitcher, FriendTags, ValidSearch, GifCollections and FcordHelper's badge list). Windows x64 is the Stable release. Linux x64, macOS and the browser extensions (Beta) are not rebuilt yet for 1.7.7: their 1.7.6 files stay available below.
+FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog, lets every FClient account talk with the shared microphone again, stops messages and pasted screenshots from getting stuck, makes Silent Delete work between FCord users again, and repairs the plugins broken by Discord's 5 December build (FrequentQuickSwitcher, FriendTags, ValidSearch, GifCollections and FcordHelper's badge list). Windows x64 is the Stable release. The Firefox extension (Beta) is signed by Mozilla. Linux x64, macOS and the Chromium extension (Beta) are not rebuilt yet for 1.7.7: their 1.7.6 files stay available below.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog,
 | [FCord-Setup-1.7.6-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
 | [FCord-Setup-1.7.6-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
 | [FCord-1.7.6-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive (still 1.7.6: the 1.7.7 build is not ready yet) |
-| [FCord-1.7.6-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer, listed by Firefox as version 1.7.6.1): open the file in Firefox to install it (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-1.7.7-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
 | [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/checksums.txt) | — | SHA-256 hashes of all release files |
 | [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/release-manifest.json) | — | Ed25519-signed update metadata |
 | [download-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/download-manifest.json) | — | Machine-readable download selection and channels |
