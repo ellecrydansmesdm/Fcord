@@ -8,17 +8,18 @@ FCord adds a configurable plugin catalog, themes, profile customization and opti
 
 ## Current release
 
-FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog, lets every FClient account talk with the shared microphone again, stops messages and pasted screenshots from getting stuck, makes Silent Delete work between FCord users again, and repairs the plugins broken by Discord's 5 December build (FrequentQuickSwitcher, FriendTags, ValidSearch, GifCollections and FcordHelper's badge list). Windows x64 is the Stable release. The Firefox extension (Beta) is signed by Mozilla. Linux x64, macOS and the Chromium extension (Beta) are not rebuilt yet for 1.7.7: their 1.7.6 files stay available below.
+FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog, lets every FClient account talk with the shared microphone again, stops messages and pasted screenshots from getting stuck, makes Silent Delete work between FCord users again, and repairs the plugins broken by Discord's 5 December build (FrequentQuickSwitcher, FriendTags, ValidSearch, GifCollections and FcordHelper's badge list). Windows x64 is the Stable release. The Firefox extension (Beta) is signed by Mozilla. Linux x64 and the Chromium extension (Beta) were added to 1.7.7 on December 5. macOS (Beta) is not rebuilt yet for 1.7.7: its 1.7.6 files stay available below.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
 | [FCord-Setup-1.7.7.exe](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7.exe) | Stable | Windows 10 / 11 x64 installer with Install, Repair and Uninstall |
 | [fcord-dist.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/fcord-dist.zip) | Stable | Windows x64 payload used by the installer and the in-client updater |
-| [FCord-Setup-1.7.6-linux-x64.deb](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-linux-x64.deb) | Beta | Debian / Ubuntu x64 installer package (still 1.7.6: the 1.7.7 build is not ready yet) |
-| [FCord-Setup-1.7.6-linux-x64.AppImage](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-linux-x64.AppImage) | Beta | Linux x64 portable AppImage installer (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-Setup-1.7.7-linux-x64.deb](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7-linux-x64.deb) | Beta | Debian / Ubuntu x64 installer package |
+| [FCord-Setup-1.7.7-linux-x64.AppImage](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7-linux-x64.AppImage) | Beta | Linux x64 portable AppImage installer |
+| [fcord-dist-linux-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/fcord-dist-linux-x64.zip) | Beta | Linux x64 payload used by the installer and the in-client updater |
 | [FCord-Setup-1.7.6-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
 | [FCord-Setup-1.7.6-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
-| [FCord-1.7.6-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-1.7.7-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
 | [FCord-1.7.7-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
 | [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/checksums.txt) | — | SHA-256 hashes of all release files |
 | [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/release-manifest.json) | — | Ed25519-signed update metadata |
