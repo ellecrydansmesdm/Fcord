@@ -17,8 +17,10 @@ FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog,
 | [FCord-Setup-1.7.7-linux-x64.deb](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7-linux-x64.deb) | Beta | Debian / Ubuntu x64 installer package |
 | [FCord-Setup-1.7.7-linux-x64.AppImage](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7-linux-x64.AppImage) | Beta | Linux x64 portable AppImage installer |
 | [fcord-dist-linux-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/fcord-dist-linux-x64.zip) | Beta | Linux x64 payload used by the installer and the in-client updater |
-| [FCord-Setup-1.7.6-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
-| [FCord-Setup-1.7.6-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-Setup-1.7.7-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) |
+| [FCord-Setup-1.7.7-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) |
+| [fcord-dist-macos-arm64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/fcord-dist-macos-arm64.zip) | Beta | macOS Apple Silicon payload used by the installer and the in-client updater |
+| [fcord-dist-macos-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/fcord-dist-macos-x64.zip) | Beta | macOS Intel payload used by the installer and the in-client updater |
 | [FCord-1.7.7-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
 | [FCord-1.7.7-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
 | [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/checksums.txt) | — | SHA-256 hashes of all release files |
@@ -27,7 +29,7 @@ FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog,
 
 SHA-256 of `FCord-Setup-1.7.7.exe`: `3c424a2551675a87a923a44ec9ff4eebff7efc18a10ec183927d69aee83c0a9b`
 
-Windows 10 / 11 (x64) is physically validated (Stable). Chromium MV3 is validated automatically (load, runtime on Discord, settings kept) and published as Beta. Linux x64 and macOS (Apple Silicon and Intel, not notarized) are validated automatically in CI against the official Discord client and published as Beta. The Firefox extension is signed by Mozilla and checked in Firefox (permanent install, load on Discord, settings kept), also published as Beta.
+Windows 10 / 11 (x64) is physically validated (Stable). Chromium MV3 is validated automatically (load, runtime on Discord, settings kept) and published as Beta. Linux x64 and macOS (Apple Silicon and Intel, not notarized) are validated automatically against the official Discord client (install, update, runtime, repair, uninstall) and published as Beta; the macOS Intel build is tested under Rosetta 2 on Apple Silicon, not on an Intel Mac. The Firefox extension is signed by Mozilla and checked in Firefox (permanent install, load on Discord, settings kept), also published as Beta.
 
 ## Install or repair
 
