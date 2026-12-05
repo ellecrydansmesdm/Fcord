@@ -4,27 +4,27 @@
 
 FCord adds a configurable plugin catalog, themes, profile customization and optional media tools to the official Discord client. Developed by [Fahd](https://github.com/ellecrydansmesdm).
 
-[Download FCord 1.7.6 for Windows x64](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6.exe) · [Release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.7.6) · [Website](https://fhubcore.dev/fcord) · [Community support](https://discord.gg/W2YgEStqJ4)
+[Download FCord 1.7.7 for Windows x64](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7.exe) · [Release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.7.7) · [Website](https://fhubcore.dev/fcord) · [Community support](https://discord.gg/W2YgEStqJ4)
 
 ## Current release
 
-FCord **1.7.6** (December 3, 2026) repairs the plugins broken by Discord's two latest builds (Questify, StatusPresets, StreamEnhancer, SongSpotlight, GifPaste and the merged profile window), sends favourite GIFs intact again with GrammarFix, completes the Spanish, Russian and Chinese translations, adds Arabic, and makes more plugin windows readable in every Discord appearance. Windows x64 is the Stable release; Linux x64, macOS and the Chromium extension are Beta. The Firefox extension (Beta) is signed by Mozilla.
+FCord **1.7.7** (December 5, 2026) rebuilds LoudMicKit around a checked catalog, lets every FClient account talk with the shared microphone again, stops messages and pasted screenshots from getting stuck, makes Silent Delete work between FCord users again, and repairs the plugins broken by Discord's 5 December build (FrequentQuickSwitcher, FriendTags, ValidSearch, GifCollections and FcordHelper's badge list). Windows x64 is the Stable release. Linux x64, macOS and the browser extensions (Beta) are not rebuilt yet for 1.7.7: their 1.7.6 files stay available below.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
-| [FCord-Setup-1.7.6.exe](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6.exe) | Stable | Windows 10 / 11 x64 installer with Install, Repair and Uninstall |
-| [fcord-dist.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/fcord-dist.zip) | Stable | Windows x64 payload used by the installer and the in-client updater |
-| [FCord-Setup-1.7.6-linux-x64.deb](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-linux-x64.deb) | Beta | Debian / Ubuntu x64 installer package |
-| [FCord-Setup-1.7.6-linux-x64.AppImage](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-linux-x64.AppImage) | Beta | Linux x64 portable AppImage installer |
-| [FCord-Setup-1.7.6-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) |
-| [FCord-Setup-1.7.6-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) |
-| [FCord-1.7.6-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
-| [FCord-1.7.6-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer, listed by Firefox as version 1.7.6.1): open the file in Firefox to install it |
-| [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/checksums.txt) | — | SHA-256 hashes of all release files |
-| [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/release-manifest.json) | — | Ed25519-signed update metadata |
-| [download-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/download-manifest.json) | — | Machine-readable download selection and channels |
+| [FCord-Setup-1.7.7.exe](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-Setup-1.7.7.exe) | Stable | Windows 10 / 11 x64 installer with Install, Repair and Uninstall |
+| [fcord-dist.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/fcord-dist.zip) | Stable | Windows x64 payload used by the installer and the in-client updater |
+| [FCord-Setup-1.7.6-linux-x64.deb](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-linux-x64.deb) | Beta | Debian / Ubuntu x64 installer package (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-Setup-1.7.6-linux-x64.AppImage](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-linux-x64.AppImage) | Beta | Linux x64 portable AppImage installer (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-Setup-1.7.6-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-Setup-1.7.6-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-Setup-1.7.6-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-1.7.6-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [FCord-1.7.6-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.6/FCord-1.7.6-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer, listed by Firefox as version 1.7.6.1): open the file in Firefox to install it (still 1.7.6: the 1.7.7 build is not ready yet) |
+| [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/checksums.txt) | — | SHA-256 hashes of all release files |
+| [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/release-manifest.json) | — | Ed25519-signed update metadata |
+| [download-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/download-manifest.json) | — | Machine-readable download selection and channels |
 
-SHA-256 of `FCord-Setup-1.7.6.exe`: `32aa363ae83a78c3d608dda9da473bb19bb1e50be66e7ac2c707d0d92dc04568`
+SHA-256 of `FCord-Setup-1.7.7.exe`: `3c424a2551675a87a923a44ec9ff4eebff7efc18a10ec183927d69aee83c0a9b`
 
 Windows 10 / 11 (x64) is physically validated (Stable). Chromium MV3 is validated automatically (load, runtime on Discord, settings kept) and published as Beta. Linux x64 and macOS (Apple Silicon and Intel, not notarized) are validated automatically in CI against the official Discord client and published as Beta. The Firefox extension is signed by Mozilla and checked in Firefox (permanent install, load on Discord, settings kept), also published as Beta.
 
@@ -42,9 +42,9 @@ On Windows, the installer requires Microsoft Edge WebView2. The release manifest
 
 From 1.4.0, FCord shows a notice when a new version is published and installs it from inside the client. A corrupt, incomplete, wrongly signed or older update is refused without changing anything.
 
-**Upgrading from 1.7.5, 1.7.1, 1.7.0, 1.6.7, 1.6.6, 1.6.5, 1.6.1, 1.6.0, 1.5.1, 1.5.0, 1.4.8, 1.4.7, 1.4.6, 1.4.5 or 1.4.0:** select **Install** in the update notice, then **Restart**. Settings, plugins, themes and saved accounts are kept. On a very busy PC the 1.4.0 updater can stop on "runtime lock timed out"; nothing is changed in that case: select Retry, or close Discord and run `FCord-Setup-1.7.6.exe`, which installs over it and keeps everything. After going back from 1.4.6 to 1.4.5, sign in to FCord Cloud again. If you used AutoDeleter's automatic deletion, turn it on again once after updating to 1.7.0 (its option was renamed).
+**Upgrading from 1.7.6, 1.7.5, 1.7.1, 1.7.0, 1.6.7, 1.6.6, 1.6.5, 1.6.1, 1.6.0, 1.5.1, 1.5.0, 1.4.8, 1.4.7, 1.4.6, 1.4.5 or 1.4.0:** select **Install** in the update notice, then **Restart**. Settings, plugins, themes and saved accounts are kept. On a very busy PC the 1.4.0 updater can stop on "runtime lock timed out"; nothing is changed in that case: select Retry, or close Discord and run `FCord-Setup-1.7.7.exe`, which installs over it and keeps everything. After going back from 1.4.6 to 1.4.5, sign in to FCord Cloud again. If you used AutoDeleter's automatic deletion, turn it on again once after updating to 1.7.0 (its option was renamed).
 
-**Upgrading from 1.3.x:** close Discord and run `FCord-Setup-1.7.6.exe`. Settings, plugins and QuickCSS are kept; the 1.3.x in-client updater does not work with the current Discord.
+**Upgrading from 1.3.x:** close Discord and run `FCord-Setup-1.7.7.exe`. Settings, plugins and QuickCSS are kept; the 1.3.x in-client updater does not work with the current Discord.
 
 **Uninstall** restores Discord's original `app.asar` for the selected channel. Personal Discord data and FCord settings are kept. Do not manually remove `app.asar`, `_app.asar`, `build_info.json` or module folders.
 
@@ -55,7 +55,7 @@ Public release assets are immutable. A later correction receives a new public ve
 - Plugins rely on Discord's internal code and can stop working after a Discord update until FCord is updated. Some optional plugins are less tested than the default set.
 - Client modifications are not endorsed by Discord. Plugins that automate actions can put an account at risk; use them knowingly.
 - Settings exports made with FCord 1.4.5 or older could contain account tokens. If you shared one, change the password of each Discord account it covered (this signs out every session) and sign in to FCord Cloud again. The [1.4.6 release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.4.6) give the details.
-- See the [release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.7.6) for the exact scope of this version.
+- See the [release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.7.7) for the exact scope of this version.
 
 ## License and source code
 
