@@ -8,7 +8,7 @@ FCord adds a configurable plugin catalog, themes, profile customization and opti
 
 ## Current release
 
-FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient keep chosen saved accounts out of it, leaves voice when Discord closes, refreshes FClient's voice connections in about 4 seconds, streams Go Live and camera from web pages (with the site's reason when one refuses), makes older themes colour Discord again, and fixes the Setup, several plugins and the Linux `.deb` (the 1.7.8 one was the 1.7.7 package). Windows x64 is the Stable release. Linux x64 and the Chromium extension (Beta) are built and tested from the same commit; macOS (Beta) keeps its 1.7.8 files until its 1.8.0 build has passed, and the Firefox extension (Beta) stays on 1.7.7 until Mozilla has signed a newer version.
+FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient keep chosen saved accounts out of it, leaves voice when Discord closes, refreshes FClient's voice connections in about 4 seconds, streams Go Live and camera from web pages (with the site's reason when one refuses), makes older themes colour Discord again, and fixes the Setup, several plugins and the Linux `.deb` (the 1.7.8 one was the 1.7.7 package). Windows x64 is the Stable release. Linux x64, macOS Apple Silicon and the Chromium extension (Beta) are built and tested from the same commit; macOS Intel (Beta) keeps its 1.7.8 files until its 1.8.0 build has passed, and the Firefox extension (Beta) stays on 1.7.7 until Mozilla has signed a newer version.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
@@ -17,9 +17,9 @@ FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient k
 | [FCord-Setup-1.8.0-linux-x64.deb](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-Setup-1.8.0-linux-x64.deb) | Beta | Debian / Ubuntu x64 installer package |
 | [FCord-Setup-1.8.0-linux-x64.AppImage](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-Setup-1.8.0-linux-x64.AppImage) | Beta | Linux x64 portable AppImage installer |
 | [fcord-dist-linux-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/fcord-dist-linux-x64.zip) | Beta | Linux x64 payload used by the installer and the in-client updater |
-| [FCord-Setup-1.7.8-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.8/FCord-Setup-1.7.8-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) |
+| [FCord-Setup-1.8.0-macos-arm64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-Setup-1.8.0-macos-arm64.dmg) | Beta | macOS Apple Silicon disk image (not notarized) |
 | [FCord-Setup-1.7.8-macos-x64.dmg](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.8/FCord-Setup-1.7.8-macos-x64.dmg) | Beta | macOS Intel disk image (not notarized) |
-| [fcord-dist-macos-arm64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.8/fcord-dist-macos-arm64.zip) | Beta | macOS Apple Silicon payload used by the installer and the in-client updater |
+| [fcord-dist-macos-arm64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/fcord-dist-macos-arm64.zip) | Beta | macOS Apple Silicon payload used by the installer and the in-client updater |
 | [fcord-dist-macos-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.8/fcord-dist-macos-x64.zip) | Beta | macOS Intel payload used by the installer and the in-client updater |
 | [FCord-1.8.0-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-1.8.0-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
 | [FCord-1.7.7-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
