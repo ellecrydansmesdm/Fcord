@@ -8,7 +8,7 @@ FCord adds a configurable plugin catalog, themes, profile customization and opti
 
 ## Current release
 
-FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient keep chosen saved accounts out of it, leaves voice when Discord closes, refreshes FClient's voice connections in about 4 seconds, streams Go Live and camera from web pages (with the site's reason when one refuses), makes older themes colour Discord again, and fixes the Setup, several plugins and the Linux `.deb` (the 1.7.8 one was the 1.7.7 package). Windows x64 is the Stable release. Linux x64, macOS (Apple Silicon, and Intel through Rosetta) and the Chromium extension (Beta) are built and tested from the same commit. The Firefox extension (Beta) stays on 1.7.7 until Mozilla has signed a newer version.
+FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient keep chosen saved accounts out of it, leaves voice when Discord closes, refreshes FClient's voice connections in about 4 seconds, streams Go Live and camera from web pages (with the site's reason when one refuses), makes older themes colour Discord again, and fixes the Setup, several plugins and the Linux `.deb` (the 1.7.8 one was the 1.7.7 package). Windows x64 is the Stable release. Linux x64, macOS (Apple Silicon, and Intel through Rosetta) and the Chromium extension (Beta) are built and tested from the same commit. The Firefox extension (Beta) is the Mozilla-signed 1.7.8 until Mozilla has signed 1.8.0.
 
 | Available asset | Channel | Purpose |
 | --- | --- | --- |
@@ -22,7 +22,7 @@ FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient k
 | [fcord-dist-macos-arm64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/fcord-dist-macos-arm64.zip) | Beta | macOS Apple Silicon payload used by the installer and the in-client updater |
 | [fcord-dist-macos-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/fcord-dist-macos-x64.zip) | Beta | macOS Intel payload used by the installer and the in-client updater |
 | [FCord-1.8.0-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-1.8.0-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
-| [FCord-1.7.7-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.7/FCord-1.7.7-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
+| [FCord-1.7.8-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.8/FCord-1.7.8-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
 | [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/checksums.txt) | — | SHA-256 hashes of all release files |
 | [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/release-manifest.json) | — | Ed25519-signed update metadata |
 | [download-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/download-manifest.json) | — | Machine-readable download selection and channels |
