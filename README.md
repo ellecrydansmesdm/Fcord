@@ -22,7 +22,7 @@ FCord **1.8.0** (December 7, 2026) reads right to left in Arabic, lets FClient k
 | [fcord-dist-macos-arm64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/fcord-dist-macos-arm64.zip) | Beta | macOS Apple Silicon payload used by the installer and the in-client updater |
 | [fcord-dist-macos-x64.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/fcord-dist-macos-x64.zip) | Beta | macOS Intel payload used by the installer and the in-client updater |
 | [FCord-1.8.0-chromium.zip](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-1.8.0-chromium.zip) | Beta | Unpacked Chromium MV3 browser extension archive |
-| [FCord-1.7.8-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.7.8/FCord-1.7.8-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
+| [FCord-1.8.0-firefox.xpi](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/FCord-1.8.0-firefox.xpi) | Beta | Firefox extension signed by Mozilla (Firefox 140 or newer): open the file in Firefox to install it |
 | [checksums.txt](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/checksums.txt) | — | SHA-256 hashes of all release files |
 | [release-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/release-manifest.json) | — | Ed25519-signed update metadata |
 | [download-manifest.json](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.0/download-manifest.json) | — | Machine-readable download selection and channels |
