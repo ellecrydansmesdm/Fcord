@@ -59,7 +59,7 @@ Public release assets are immutable. A later correction receives a new public ve
 - Plugins rely on Discord's internal code and can stop working after a Discord update until FCord is updated. Some optional plugins are less tested than the default set.
 - Client modifications are not endorsed by Discord. Plugins that automate actions can put an account at risk; use them knowingly.
 - Settings exports made with FCord 1.4.5 or older could contain account tokens. If you shared one, change the password of each Discord account it covered (this signs out every session) and sign in to FCord Cloud again. The [1.4.6 release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.4.6) give the details.
-- macOS: since December 10, Discord for macOS (0.0.427) installs through a small launcher that downloads the app on first start. FCord's macOS installer does not find that layout yet: Discord installs made before that date still work with FCord 1.8.3, and the macOS files are added to 1.8.4 once it is supported.
+- macOS: since December 10, Discord for macOS (0.0.427) installs through a small launcher that downloads the app on first start. FCord's macOS installer does not find that layout yet: Discord installs made before that date still work with FCord 1.8.3, and the next FCord version brings macOS once the installer supports it.
 - See the [release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.8.4) for the exact scope of this version.
 
 ## License and source code
