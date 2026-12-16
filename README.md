@@ -2,7 +2,7 @@
 
 # FCord
 
-FCord adds a configurable plugin catalog, themes, profile customization and optional media tools to the official Discord client. Developed by [ellecrydansmesdm](https://github.com/ellecrydansmesdm).
+FCord adds a configurable plugin catalog, themes, profile customization and optional media tools to the official Discord client. Developed by [Fahd](https://github.com/ellecrydansmesdm).
 
 [Download FCord 1.8.5 for Windows x64](https://github.com/ellecrydansmesdm/Fcord/releases/download/v1.8.5/FCord-Setup-1.8.5.exe) · [Release notes](https://github.com/ellecrydansmesdm/Fcord/releases/tag/v1.8.5) · [Website](https://fhubcore.dev/fcord) · [Community support](https://discord.gg/W2YgEStqJ4)
 
